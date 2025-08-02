@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stylish File Upload UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-6">
+
+  <template class="js-video-tem">
+    <li class="flex flex-col bg-blue-50 p-4 rounded-xl shadow-sm space-y-3">
+      <video controls class="js-video w-full rounded-md shadow-md" src=""></video>
+      <div class="space-y-1">
+        <p class="js-video-type text-gray-900 font-medium">sample-video.mp4</p>
+        <p class="js-video-time-upload text-gray-600 text-sm">Uploaded: 2025-08-01</p>
+        <p class="js-video-descript text-gray-700 text-sm italic">Sample video file description goes here.</p>
+      </div>
+      <div class="flex gap-2">
+        <button class="js-del-btn px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600 text-sm">Delete</button>
+        <button class="js-edit-descript px-3 py-1 bg-orange-500 text-white rounded hover:bg-red-600 text-sm">Edit</button>
+        <input type="file" class="js-edit-btn block text-sm text-white 
+           border border-yellow-500 rounded-lg cursor-pointer bg-yellow-400 
+           file:py-1 file:px-3 file:rounded-lg file:border-0 
+           file:text-sm file:font-semibold file:bg-yellow-400 file:text-white 
+           hover:file:bg-yellow-500 transition"/>
+      </div>
+    </li>
+  </template>
+  
+
+  <template class="js-img-tem">
+    <li class="flex flex-col bg-blue-50 p-4 rounded-xl shadow-sm space-y-3">
+      <img class="js-img w-full rounded-md shadow-md" src=""></img>
+      <div class="space-y-1">
+        <p class="js-img-type text-gray-900 font-medium">sample-image.jpg</p>
+        <p class="js-img-upload-time text-gray-600 text-sm">Uploaded: 2025-08-01</p>
+        <p class="js-img-descript text-gray-700 text-sm italic">Sample image file description goes here.</p>
+      </div>
+      <div class="flex gap-2">
+        <button class="js-del-btn px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600 text-sm">Delete</button>
+        <button class="js-edit-descript px-3 py-1 bg-orange-500 text-white rounded hover:bg-orange-600 text-sm">Edit</button>
+        <input type="file" class="js-edit-btn block text-sm text-white 
+           border border-yellow-500 rounded-lg cursor-pointer bg-yellow-400 
+           file:py-1 file:px-3 file:rounded-lg file:border-0 
+           file:text-sm file:font-semibold file:bg-yellow-400 file:text-white 
+           hover:file:bg-yellow-500 transition"/>
+      </div>
+    </li>
+  </template>
+  
+
+  <div class="bg-white shadow-xl rounded-2xl p-6 w-full max-w-xl space-y-6">
+    <h1 class="text-2xl font-bold text-gray-800 text-center">Upload Your File</h1>
+
+    <form class="js-file-form space-y-4">
+      <div>
+        <label class="block text-gray-700 mb-1">File</label>
+        <input 
+          type="file"
+          class="js-file-inp block w-full text-sm text-gray-700 border border-gray-300 rounded-lg cursor-pointer bg-gray-50 file:mr-4 file:py-2 file:px-4
+          file:rounded-lg file:border-0 file:text-sm file:font-semibold
+          file:bg-blue-50 file:text-blue-700
+          hover:file:bg-blue-100 transition"
+        />
+      </div>
+    
+      <div>
+        <label class="block text-gray-700 mb-1">Description</label>
+        <input 
+          type="text" 
+          placeholder="Enter a short description..." 
+          class="js-file-descript w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-300"
+        />
+      </div>
+
+      <div>
+        <button type="submit" class="px-4 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition">
+          Upload
+        </button>
+      </div>
+    </form>
+    
+
+    <div class="space-y-4">
+      <h2 class="text-lg font-semibold text-gray-700">Uploaded Files</h2>
+
+      <ul class="js-files-list space-y-3">
+        <!-- Uploaded items go here -->
+      </ul>
+    </div>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
